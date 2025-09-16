@@ -1,0 +1,22 @@
+{
+  "name": "mcp-weather-demo",
+  "version": "1.0.0",
+  "description": "Simple MCP weather capability server and client example",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2",
+    "@types/express": "^4.17.17",
+    "@types/node-fetch": "^2.6.2"
+  }
+}
